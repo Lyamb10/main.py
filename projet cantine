@@ -1,0 +1,35 @@
+import streamlit as st
+
+# 1. Le titre principal de ton site
+st.title("Projet CDSG : Gestion des Déchets de la Cantine")
+
+# 2. Présentation du collège
+st.header("Notre Collège et les ODD")
+st.write("""
+Nous sommes un collège situé dans le Vaucluse (France) avec **700 demi-pensionnaires**. 
+Dans le cadre de la CDSG et en lien avec les Objectifs de Développement Durable (ODD), 
+nous agissons pour quantifier et réduire le gaspillage alimentaire de notre cantine.
+""")
+
+# 3. Présentation des poubelles de tri
+st.header("Notre Système de Tri")
+st.write("Chaque jour, nous trions nos déchets en 4 catégories :")
+
+# Création de 4 colonnes pour présenter les poubelles
+col1, col2, col3, col4 = st.columns(4)
+
+with col1:
+    st.subheader("🧻")
+    st.write("Serviettes papiers")
+
+with col2:
+    st.subheader("🥖")
+    st.write("Le pain")
+
+with col3:
+    st.subheader("📦")
+    st.write("Les emballages")
+
+with col4:
+    st.subheader("🍏")
+    st.write("Fruits entamés")
